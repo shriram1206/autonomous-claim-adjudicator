@@ -1,0 +1,209 @@
+/* Theme inspired by theme-kit.tsx */
+
+:root {
+    --bg: #ffffff;
+    --bg-soft: #fafafa;
+    --surface: #ffffff;
+    --text: #0a0a0a;
+    --text-muted: #737373;
+    --text-subtle: #a3a3a3;
+    --border: #e5e5e5;
+    --border-soft: #f0f0f0;
+    --primary: #0a0a0a;
+    --success: #22c55e;
+    --success-bg: #f0fdf4;
+
+    --radius-md: 10px;
+    --radius-xl: 20px;
+
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.06);
+    --shadow-md: 0 4px 14px rgba(10, 10, 10, 0.12);
+
+    --font-body: 'Inter', sans-serif;
+    /* Fallback for Geist */
+    --font-display: 'Instrument Serif', Georgia, serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--bg-soft);
+    color: var(--text);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+}
+
+.page-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 64px 48px;
+}
+
+/* Typography elements mimicking ThemeText / ThemeSection */
+.eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: var(--text-subtle);
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.display-title {
+    font-family: var(--font-display);
+    font-size: clamp(36px, 4vw, 52px);
+    font-weight: 400;
+    letter-spacing: -1.5px;
+    line-height: 1.1;
+    margin-bottom: 18px;
+}
+
+.description {
+    color: var(--text-muted);
+    font-size: 17px;
+    max-width: 620px;
+}
+
+.section-title {
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+
+.text-body {
+    font-size: 14px;
+}
+
+.text-body.muted {
+    color: var(--text-muted);
+}
+
+.text-body.subtle {
+    color: var(--text-subtle);
+}
+
+.text-subtle {
+    color: var(--text-subtle);
+}
+
+/* Layout: Left/Right Split */
+.interaction-layout {
+    display: flex;
+    gap: 32px;
+    align-items: flex-start;
+}
+
+.left-panel {
+    flex: 6;
+    /* Takes up 60% relative size */
+}
+
+.right-panel {
+    flex: 4;
+    /* Takes up 40% */
+}
+
+/* Common Components */
+.theme-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    padding: 32px;
+    box-shadow: var(--shadow-sm);
+}
+
+.ghost-card {
+    background: transparent;
+    border: 1px solid var(--border-soft);
+    padding: 16px 20px;
+    box-shadow: none;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.widget-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 32px;
+}
+
+.mic-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Ensuring the Convai widget has some presence */
+    min-height: 80px;
+}
+
+/* Stacks */
+.stack {
+    display: flex;
+    gap: 12px;
+}
+
+.stack.horizontal {
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.stack.vertical {
+    flex-direction: column;
+}
+
+.check-list {
+    margin: 24px 0;
+}
+
+/* Badge */
+.badge.success {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 10px;
+    border-radius: 999px;
+    border: 1px solid #bbf7d0;
+    background: var(--success-bg);
+    color: #15803d;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1;
+}
+
+/* Dividers */
+.divider {
+    height: 1px;
+    width: 100%;
+    background: linear-gradient(to right, transparent, var(--border) 30%, var(--border) 70%, transparent);
+    margin: 48px 0;
+}
+
+.divider.slim {
+    margin: 24px 0;
+    background: var(--border-soft);
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+    .page-container {
+        padding: 48px 24px;
+    }
+
+    .interaction-layout {
+        flex-direction: column;
+    }
+
+    .left-panel,
+    .right-panel {
+        width: 100%;
+    }
+}

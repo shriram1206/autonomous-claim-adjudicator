@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Arun Kumar",
+    "dob": "1990-05-14",
+    "member_id": "MEM10234",
+    "claim_status": "Approved"
+  },
+  {
+    "name": "Divya Shree",
+    "dob": "1985-11-02",
+    "member_id": "MEM10567",
+    "claim_status": "Pending"
+  },
+  {
+    "name": "Rahul Menon",
+    "dob": "1978-08-23",
+    "member_id": "MEM10891",
+    "claim_status": "Denied"
+  },
+  {
+    "name": "Priya Nair",
+    "dob": "1995-01-30",
+    "member_id": "MEM11023",
+    "claim_status": "Approved"
+  },
+  {
+    "name": "Karthik Rajan",
+    "dob": "1982-12-05",
+    "member_id": "MEM11456",
+    "claim_status": "Under Review"
+  },
+  {
+    "name": "Sneha Patel",
+    "dob": "1993-07-19",
+    "member_id": "MEM11789",
+    "claim_status": "Approved"
+  },
+  {
+    "name": "Vikram Singh",
+    "dob": "1988-03-11",
+    "member_id": "MEM12034",
+    "claim_status": "Pending"
+  },
+  {
+    "name": "Meera Iyer",
+    "dob": "1991-09-27",
+    "member_id": "MEM12367",
+    "claim_status": "Denied"
+  }
+]
